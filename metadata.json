@@ -1,0 +1,6 @@
+{
+  "name": "Med Mastery Pro",
+  "description": "Residency & medical licensing exam prep platform for USMLE Step 3, ERMP, NEET-PG, INI-CET, and FMGE with OnCourse 5-phase explanations, dual-standard guideline comparison, spaced-repetition flashcards, and AI Med-Educator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
